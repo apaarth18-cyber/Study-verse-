@@ -1,0 +1,9 @@
+{
+  "name": "Studyverse \u2014 Student Preparation",
+  "short_name": "Studyverse",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "CBSE Class 12 PCM and CUET study workspace"
+}
